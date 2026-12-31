@@ -64,14 +64,21 @@ Start playing any movie or episode and **BH Player** automatically handles subti
 
 ---
 
-## Quick Start
+## Download & Quick Start
 
-1. Download the latest release from **[Releases](https://github.com/BlackHatLK/BHPlayer/releases/latest)** *(Windows 10 / 11 x64)*.
+Head to the **[Latest Release (v1.1.0)](https://github.com/BlackHatLK/BHPlayer/releases/latest)**:
+
+| Build | Platform | Size | Best For |
+| :--- | :--- | :---: | :--- |
+| **[`BHPlayer-v1.1.0-win-x64-Portable.zip`](https://github.com/BlackHatLK/BHPlayer/releases/download/v1.1.0/BHPlayer-v1.1.0-win-x64-Portable.zip)** | Windows 10 / 11 (x64) | 106 MB | **Self-Contained Portable** — includes .NET 10 Desktop Runtime, LibVLC, and Whisper.net. Unzip and double-click `BHPlayer.exe`, **no install required**. |
+
+### Getting Started
+1. Download and extract **`BHPlayer-v1.1.0-win-x64-Portable.zip`** *(Windows 10 / 11 64-bit)*.
 2. *(Optional, recommended)* Install FFmpeg for embedded subtitle extraction & Whisper audio decoding:
    ```powershell
    winget install Gyan.FFmpeg
    ```
-3. Launch **BH Player**, click the **`⚙`** icon next to **✦ AI Sub** to open **Sub Studio**, and click **Get Free Key → Paste & Verify** to connect your free Gemini API key.
+3. Launch **`BHPlayer.exe`**, click the **`⚙`** icon next to **✦ AI Sub** to open **Sub Studio**, and click **Get Free Key → Paste & Verify** to connect your free Gemini API key.
 4. *(Optional)* Open **Sub Studio → Sources & Whisper** to download a local Whisper model (`Tiny` 75 MB, `Base` 142 MB, or `Small` 466 MB) for automatic speech-to-text on videos without subtitles.
 5. Drag and drop any movie or press **`Ctrl+O`** / **`Ctrl+U`** to play!
 
